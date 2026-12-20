@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    float V0, tempo, Y, gravidade;
+
+    printf("Informe avelocidade inicial do projétil:");
+    scanf("%f", &V0);
+
+    printf("Informe qual foi o tempo de voo:");
+    scanf("%f", &tempo);
+
+    printf("Qual o valor da gravidade:");
+    scanf("%f", &gravidade);
+
+    Y = V0 * tempo - (0.5 * gravidade * pow(tempo, 2));
+    printf("A posição final do projétil é de %f metros", Y);
+
+    return 0;
+}
