@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main() {
+    float valor;
+
+    printf("Digite a pontuacao/porcentagem do exame (0 a 100): ");
+    scanf("%f", &valor);
+
+    if (valor < 0 || valor > 100){
+        printf("Valor invalido. Favor informar um valor valido: \n");
+        scanf("%f", &valor);
+    }
+
+    else if (valor == 0) {
+        printf("Estagio: Retinopatia ausente\n");}
+
+    else if (valor < 25) {
+        printf("Estagio: Leve\n");}
+
+    else if (valor < 50) {
+        printf("Estagio: Moderada\n");} 
+
+    else if (valor < 75) {
+        printf("Estagio: Severa\n");} 
+
+    else {
+        printf("Estagio: Proliferativa\n");}
+
+    return 0;
+}
