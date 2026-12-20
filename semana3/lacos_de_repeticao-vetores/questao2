@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    const int chave = 602185;
+    int chave_digitada;
+    int tentativas = 0;
+    int acesso_concedido = 0;
+
+    while (tentativas < 3){
+        printf("Digite a Chave de Acesso: ");
+        scanf("%d", &chave_digitada);
+
+        if (chave_digitada == chave) {
+            printf("\nConexao estabelecida\n");
+            
+        else {
+            tentativas++;
+            printf("Chave incorreta! Tente novamente.\n");
+        }
+    }
+    if (tentativas>=3){
+        printf("O número de tentativas foi exceddido.");
+    }
+    return 0;
+}
