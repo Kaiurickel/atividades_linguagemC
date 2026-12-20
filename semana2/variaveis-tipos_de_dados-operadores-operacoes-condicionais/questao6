@@ -1,0 +1,50 @@
+#include <stdio.h>
+
+int main() {
+    char comando;
+
+    printf("Comandos:\n");
+    printf(" W/w: Mover para Frente\n");
+    printf(" S/s: Mover para Trás\n");
+    printf(" A/a: Virar à Esquerda\n");
+    printf(" D/d: Virar à Direita\n");
+    printf(" X/x: Parar Robô\n");
+
+    printf("Digite o comando de movimentacao: ");
+    scanf(" %c", &comando);
+
+    printf("\n[STATUS ATUADORES]: ");
+
+    switch (comando) {
+        case 'W':
+        case 'w':
+            printf("Robô movendo para FRENTE.\n");
+            break;
+
+        case 'S':
+        case 's':
+            printf("Robô movendo para TRÁS.\n");
+            break;
+
+        case 'A':
+        case 'a':
+            printf("Robô virando à ESQUERDA.\n");
+            break;
+
+        case 'D':
+        case 'd':
+            printf("Robô virando à DIREITA.\n");
+            break;
+
+        case 'X':
+        case 'x':
+            printf("Parada solicitada.\n");
+            break;
+
+        default:
+            printf("Comando desconhecido ('%c')\n", comando);
+            break;
+    }
+
+    return 0;
+}
