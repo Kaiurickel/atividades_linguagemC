@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int ouro, prata, bronze;
+    printf ("Qual a quantidade de ouro que o jogador coletou:");
+    scanf ("%d", &ouro);
+    prata = ouro * 10;
+    bronze = ouro * 100;
+    printf ("O jogador possui %d moedas de ouro, %d moedas de prata e %d moedas de bronze", ouro, prata, bronze);
+
+    return 0;
+}
