@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main(){
+    char *sintomas[4] = {"febre alta","tosse persistente","dor no peito","falta de ar"};
+    int resposta;
+    char confirmado [200];
+    int i, j=0;
+
+
+    printf("\n Olá paciente. Primeiramente, eu preciso fazer algumas perguntas de rotina para vocẽ:\n");
+
+    for(i=0; i<4; i++){
+        printf("\nVocẽ está sentindo %s. Digite 1 para sim e 0 para não: \n", sintomas[i]);
+        scanf("%d", &resposta);
+        if (resposta == 1){
+            j++;}
+        }
+    if (j == 1) {
+        printf("Você será encaminhado para a Emergência.\n");}
+    else if (j == 2) {
+        printf("Você será encaminhado para a Urgência.\n");}
+    else if (j == 3) {
+        printf("Você será encaminhado para o Ambulatório.\n");}
+    else if (j >= 4) {
+        printf("Você será encaminhado para a UTI.\n");}
+    else {
+        printf("Nenhum sintoma grave informado.\n");}
+
+    printf("\nAtendimento concluído.\n");
+
+    return 0;}
