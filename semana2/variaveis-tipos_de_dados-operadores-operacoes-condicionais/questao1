@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int forca, arma, defesa_inimigo;
+    printf("Qual eh a força do personagem: ");
+    scanf ("%d", &forca);
+    printf("Qual eh quantidade de dano que a arma do personagem causa: ");
+    scanf ("%d", &arma);
+    printf("Quanto de dano o inimigo bloqueia: ");
+    scanf ("%d", &defesa_inimigo);
+    int dano_final = (forca * 1.5) + (arma - defesa_inimigo);
+    printf("O dano final é: %d\n", dano_final);     
+    return 0;
+
+}
