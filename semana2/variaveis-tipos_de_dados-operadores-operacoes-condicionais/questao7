@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    int cavalo_x, cavalo_y;
+    int peao_x, peao_y;
+    int dif_x, dif_y;
+
+    printf("Digite as coordenadas (X Y) do Cavalo (1 a 8): ");
+    scanf("%d %d", &cavalo_x, &cavalo_y);
+
+    printf("Digite as coordenadas (X Y) do Peao (1 a 8): ");
+    scanf("%d %d", &peao_x, &peao_y);
+
+    if (cavalo_x < 1 || cavalo_x > 8 || cavalo_y < 1 || cavalo_y > 8 || peao_x < 1 || peao_x > 8 || peao_y < 1 || peao_y > 8) {
+        printf("\nErro: As coordenadas devem estar no intervalo de 1 a 8!\n");
+        return 1;}
+
+    dif_x = cavalo_x - peao_x;
+    if (dif_x < 0) {
+        dif_x = -dif_x;}
+
+    dif_y = cavalo_y - peao_y;
+    if (dif_y < 0) {
+        dif_y = -dif_y;}
+
+    if ((dif_x == 2 && dif_y == 1) || (dif_x == 1 && dif_y == 2)) {
+        printf("\n o peão está sob alcance direto de ataque do Cavalo.\n");
+    } else {
+        printf("\n O Peao não esta sob alcance do Cavalo na proxima rodada.\n");}
+
+    return 0;}
