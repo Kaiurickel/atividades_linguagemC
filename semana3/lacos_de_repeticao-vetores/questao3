@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    int contador = 0;
+    int transacoes;
+
+    do {
+        printf("Escreva o codigo da transacao: ");
+        scanf("%d", &transacoes);
+
+        if (transacoes != 0) {
+            if (transacoes < 0 || transacoes > 999) {
+                contador++;
+                printf("Codigo suspeito registrado");
+            }
+        } else {
+            printf("Execucao encerrada.\n");
+        }
+    } while (transacoes != 0);
+        
+    printf("O numero de operacoes suspeitas registradas: %d\n", contador);
+
+    return 0;
+}
