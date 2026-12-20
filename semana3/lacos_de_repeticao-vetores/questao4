@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() {
+    int total_saltos;
+    char roteador[50];
+    float tempo;
+
+    printf("Digite o numero maximo de saltos (N): ");
+    scanf("%d", &total_saltos);
+
+    for (int i = 1; i <= total_saltos; i++) {
+        printf("Nome do roteador: ");
+        scanf(" %49s", roteador); 
+
+        printf("Tempo de resposta (ms): ");
+        scanf("%f", &tempo);
+
+        printf("Pacote passou por '%s' com tempo de %.1f ms.\n", roteador, tempo);
+
+        if(tempo < 0) {
+            printf("Rota perdida.\n");
+            break;}
+    }
+
+    return 0;
+}
