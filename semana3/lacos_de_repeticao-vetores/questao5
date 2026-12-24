@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    float vetor[10];
+    int max = vetor[0]; 
+    int i;
+
+    for (i = 0; i < 10; i++) {
+        printf("Digite a %da leitura de temperatura: ", i+1);
+        scanf("%f", &vetor[i]);}
+
+    for (i = 1; i < 10; i++) {
+        if (vetor[i] > max) {
+            max = vetor[i];}
+        }
+
+   printf("O valor maximo foi: %d\n", max);
+   
+    return 0;
+}
