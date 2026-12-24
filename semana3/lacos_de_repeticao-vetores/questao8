@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    float bpm[12];
+    float media[12];
+    int i;
+    int contador = 0;
+
+    for (i=0; i < 12; i++){
+        printf("Digite a %da quqnditdade de batimentos por minuto (BPM): ", i+1);
+        scanf("%f", &bpm[i]);}
+
+    for (i = 0; i < 12; i++) {
+        if (i == 0) {
+            media[i] = (bpm[0] + bpm[1]) / 2.0f;
+            contador ++;
+        } else if (i == 11) {
+            media[i] = (bpm[10] + bpm[11]) / 2.0f;
+            contador ++;
+        } else {
+            media[i] = (bpm[i - 1] + bpm[i] + bpm[i + 1]) / 3.0f;
+            contador ++;
+        }
+        printf("\n Os valores das médias medidas são: %d -> %.2f", contador, media[i]);
+    }
+    return 0;
+    }
